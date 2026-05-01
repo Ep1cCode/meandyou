@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Meddon&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+
+body {
+    background-image: url(imgs/fundoindex.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    min-height: 100vh;
+}
+.container {
+    background-image: url(imgs/fundoinde.png);
+    background-size: cover;
+    padding: 20px;
+    border-radius: 20px;
+    display: inline-block;
+    width: 90%;
+    max-width: 420px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+}
+
+.myboy {
+    font-family: 'Meddon', cursive;
+    color: #1a1a1a;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+span{
+    color: #f31b1b;
+}
+
+
+.ivantill {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.ata {
+    font-family: 'Shantell Sans', cursive;
+    color: #1a1a1a;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+
+.sim, .nao {
+    font-family: 'Shantell Sans', cursive;
+    border: none;
+    color: white;
+    padding: 15px 25px;
+    margin: 10px 5px;
+    border-radius: 5px;
+    font-size: 19px;
+     font-weight: bold;
+    cursor: pointer;
+    width: 45%;
+    transition-duration: 0.4s;
+}
+
+.sim {
+    background-color: #78A97E;
+}
+
+.nao {
+    background-color: #E56C3F;
+}
+
+.sim:hover{
+    background-color: #518557;
+}
+
+.nao:hover{
+    background-color: #b93e18;
+}
+
+.sim:active{
+    transform: scale(0.93);
+}
+
+.nao:active{
+    transform: scale(0.93);
+}
+
+.sim:active{
+    box-shadow: 0 0 15px #78A97E;
+}
+
+.nao:active{
+    box-shadow: 0 0 15px #be5129;
+}
+/* Pagina 2 */
+
+.pag2 {
+    background-image: url(imgs/fundooption.png);
+}
+ 
+.uiui {
+    font-family: 'Meddon', cursive;
+    color: #1a1a1a;
+    font-size: 35px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.galeria{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 40px;
+    flex-wrap: wrap;
+
+}
+
+.item{
+    text-align: center;
+    width: 200px;
+    color: #1a1a1a;
+    font-family: 'Shantell Sans', cursive;}
+
+.item img{
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.item p{
+    margin-top: 10px;
+    color: white;
+    font-size: 16px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* Pagina 3 */
+
+.pag3 {
+    background-image: url(imgs/fundomomen.png);
+}
+
+.voltar{
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    font-size: 14px;
+    color: white;
+    text-decoration: none;
+    background: rgba(0,0,0,0.4);
+    padding: 6px 10px;
+    border-radius: 8px;
+    z-index: 1000;
+}
+
+.voltar:hover{
+    background: rgba(0,0,0,0.7);
+}
+
+
+.carrossel{
+    text-align: center;
+}
+
+#foto{
+    width: 300px;
+    border-radius: 15px;
+}
+
+#texto{
+    margin-top: 15px;
+    font-size: 18px;
+    color: white;
+}
+
+.btn{
+    padding: 10px 15px;
+    font-size: 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#texto {
+    font-family: 'Shantell Sans', cursive;
+    font-size: 25px;
+}
+
+.momen {
+    font-family: 'Meddon', cursive;
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Pagina 4 */
+.pag4 {
+    background-image: url(imgs/fundomusiquinha.png);
+}
+
+section{
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Pagina cartinha */
+
+.pag5{
+    background-image: url(imgs/fundolover.png);
+}
+
+.container2 {
+    background-color:aliceblue;
+    background-size: cover;
+    padding: 40px;
+    border-radius: 20px;
+    display: inline-block;
+    width: 90%;
+    max-width: 420px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+}
+
+.myboyy {
+    font-family: 'Meddon', cursive;
+    color: #1a1a1a;
+    font-size: 28px;
+    margin-bottom: 0px;
+}

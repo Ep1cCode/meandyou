@@ -1,0 +1,106 @@
+body{
+    margin: 0;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* PC */
+h1{
+    font-size: 60px;
+    color: red;
+    text-shadow: 0 0 15px red;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    margin: 0;
+    text-align: center;
+    width: 90%;
+}
+
+p{
+    font-size: 22px;
+    color: rgb(255, 0, 0);
+    text-shadow: 0 0 15px red;
+
+    position: absolute;
+    top: calc(50% + 45px);
+    left: 50%;
+    transform: translateX(-50%);
+
+    margin: 0;
+    text-align: center;
+    width: 90%;
+}
+
+.voltar{
+    position: absolute;
+    top: calc(50% + 95px);
+    left: 50%;
+    transform: translateX(-50%);
+
+    padding: 12px 22px;
+    font-size: 18px;
+
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    box-shadow: 0 0 15px red;
+    transition: 0.2s;
+}
+
+.voltar:hover{
+    background: darkred;
+    transform: translateX(-50%) scale(1.05);
+}
+
+.voltar:active{
+    transform: translateX(-50%) scale(0.95);
+}
+
+/* CELULAR */
+@media (max-width: 768px){
+
+    h1{
+        font-size: 38px;
+        top: 45%;
+    }
+
+    p{
+        font-size: 18px;
+        top: calc(45% + 45px);
+    }
+
+    .voltar{
+        top: calc(45% + 95px);
+        font-size: 16px;
+        padding: 12px 18px;
+        width: 180px;
+    }
+}
+
+@media (max-width: 480px){
+
+    h1{
+        font-size: 30px;
+        top: 42%;
+    }
+
+    p{
+        font-size: 16px;
+        top: calc(42% + 40px);
+    }
+
+    .voltar{
+        top: calc(42% + 85px);
+        width: 160px;
+        font-size: 15px;
+    }
+}
